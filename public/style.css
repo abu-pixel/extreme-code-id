@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    font-family: monospace;
+    background-color: #1e1e1e;
+    color: #fff;
+}
+
+.ide-container {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    width: 220px;
+    background-color: #252526;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    border-right: 1px solid #333;
+}
+
+.sidebar h2 {
+    margin-top: 0;
+}
+
+#fileList {
+    list-style: none;
+    padding: 0;
+    flex-grow: 1;
+    overflow-y: auto;
+}
+
+#fileList li {
+    padding: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+#fileList li.active {
+    background-color: #007acc;
+}
+
+.file-buttons button {
+    width: 100%;
+    margin-top: 5px;
+    padding: 5px;
+    background-color: #0e639c;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.file-buttons button:hover {
+    background-color: #1177bb;
+}
+
+.main-panel {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.tabs {
+    display: flex;
+    margin-bottom: 5px;
+}
+
+.tab {
+    background-color: #333;
+    padding: 5px 10px;
+    margin-right: 5px;
+    cursor: pointer;
+    border-radius: 4px 4px 0 0;
+}
+
+.tab.active {
+    background-color: #555;
+}
+
+.editor-container {
+    position: relative;
+    flex-grow: 1;
+}
+
+#editor {
+    width: 100%;
+    height: 300px;
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    resize: none;
+    position: relative;
+    z-index: 2;
+    caret-color: white;
+}
+
+.highlight {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 300px;
+    padding: 10px;
+    pointer-events: none;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    color: transparent;
+    text-shadow: 0 0 0 #d4d4d4;
+    font-size: 16px;
+    font-family: monospace;
+    overflow-wrap: break-word;
+    z-index: 1;
+}
+
+.keyword { color: #569CD6; }
+.string { color: #D69D85; }
+.comment { color: #6A9955; }
+
+#livePreview {
+    flex-grow: 1;
+    width: 100%;
+    border: 1px solid #333;
+    margin-top: 10px;
+}

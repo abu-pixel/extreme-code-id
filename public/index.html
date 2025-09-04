@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Extreme VS Code IDE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ide-container">
+    <div class="sidebar">
+        <h2>Workspace</h2>
+        <ul id="fileList"></ul>
+        <div class="file-buttons">
+            <button id="newFileBtn">New</button>
+            <button id="deleteFileBtn">Delete</button>
+            <button id="importFileBtn">Import</button>
+            <button id="exportFileBtn">Export</button>
+        </div>
+    </div>
+
+    <div class="main-panel">
+        <div class="tabs" id="tabs"></div>
+        <div class="editor-container">
+            <pre id="highlight" class="highlight"></pre>
+            <textarea id="editor" placeholder="Start coding here..."></textarea>
+        </div>
+        <h2>Live Preview</h2>
+        <iframe id="livePreview" sandbox="allow-scripts"></iframe>
+    </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
